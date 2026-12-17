@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"blog.acsy.com","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="数字检察有广义、狭义两说。广义的数字检察是数字中国在检察机关的具体体现，涵盖法律监督、检察办案、检察管理、检察服务；狭义的数字检察，基本等价于大数据法律监督——梳理业务规则、建立监督模型、发现类案线索，进而推动个案纠正、类案治理和机制完善。 “大数据法律监督过时了，将来是智能体法律监督”，这个说法的问题在于把数据要素层和计算建模层混为一谈。大数据法律监督的“大数据”，首先是法律监督的工作基础。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="大数据法律监督不是“牛夫人”">
+<meta property="og:url" content="https://blog.acsy.com/2026/big-data.html">
+<meta property="og:site_name" content="法数纵横">
+<meta property="og:description" content="数字检察有广义、狭义两说。广义的数字检察是数字中国在检察机关的具体体现，涵盖法律监督、检察办案、检察管理、检察服务；狭义的数字检察，基本等价于大数据法律监督——梳理业务规则、建立监督模型、发现类案线索，进而推动个案纠正、类案治理和机制完善。 “大数据法律监督过时了，将来是智能体法律监督”，这个说法的问题在于把数据要素层和计算建模层混为一谈。大数据法律监督的“大数据”，首先是法律监督的工作基础。">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-12T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-17T03:03:21.447Z">
+<meta property="article:author" content="Robin">
+<meta property="article:tag" content="法数纵横,极客纵横,纵横沙龙,法律,信息化,数字化,智能化,检察业务应用系统,数字检察,大数据法律监督模型,检察智能化应用">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://blog.acsy.com/2026/big-data.html">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://blog.acsy.com/2026/big-data.html","path":"2026/big-data.html","title":"大数据法律监督不是“牛夫人”"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>大数据法律监督不是“牛夫人” | 法数纵横</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">法数纵横</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">法律与数字化的一隅之言</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%B3%95%E5%BE%8B%E7%9B%91%E7%9D%A3%E4%B8%8D%E6%98%AF%E2%80%9C%E7%89%9B%E5%A4%AB%E4%BA%BA%E2%80%9D"><span class="nav-number">1.</span> <span class="nav-text">大数据法律监督不是“牛夫人”</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E3%80%81%E5%85%88%E6%8D%8B%E8%83%8C%E6%99%AF%EF%BC%9A%E6%95%B0%E5%AD%97%E4%B8%AD%E5%9B%BD%E3%80%81%E6%95%B0%E5%AD%97%E6%A3%80%E5%AF%9F%E3%80%81%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%B3%95%E5%BE%8B%E7%9B%91%E7%9D%A3"><span class="nav-number">1.1.</span> <span class="nav-text">一、先捋背景：数字中国、数字检察、大数据法律监督</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%B8%80%EF%BC%89%E6%95%B0%E5%AD%97%E6%A3%80%E5%AF%9F"><span class="nav-number">1.1.1.</span> <span class="nav-text">（一）数字检察</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%BA%8C%EF%BC%89%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%B3%95%E5%BE%8B%E7%9B%91%E7%9D%A3"><span class="nav-number">1.1.2.</span> <span class="nav-text">（二）大数据法律监督</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%B9%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%B3%95%E5%BE%8B%E7%9B%91%E7%9D%A3%E5%B7%A5%E4%BD%9C%E7%9A%84%E5%8A%A9%E5%8A%9B"><span class="nav-number">1.2.</span> <span class="nav-text">二、人工智能对大数据法律监督工作的助力</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%B8%80%EF%BC%89%E6%95%B0%E6%8D%AE%E6%94%AF%E6%8C%81%E8%83%BD%E5%8A%9B%E7%9A%84%E6%89%A9%E5%B1%95"><span class="nav-number">1.2.1.</span> <span class="nav-text">（一）数据支持能力的扩展</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%BA%8C%EF%BC%89%E6%99%BA%E8%83%BD%E5%BB%BA%E6%A8%A1%E8%83%BD%E5%8A%9B%E7%9A%84%E6%94%AF%E6%8C%81"><span class="nav-number">1.2.2.</span> <span class="nav-text">（二）智能建模能力的支持</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%B8%89%EF%BC%89%E7%9F%A5%E8%AF%86%E7%AE%A1%E7%90%86%E8%83%BD%E5%8A%9B%E7%9A%84%E6%94%AF%E6%8C%81"><span class="nav-number">1.2.3.</span> <span class="nav-text">（三）知识管理能力的支持</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%89%E3%80%81%E5%88%86%E5%B1%82%E6%9D%A5%E7%9C%8B%EF%BC%9A%E2%80%9C%E8%BF%87%E6%97%B6%E8%AE%BA%E2%80%9D%E4%B8%BA%E4%BB%80%E4%B9%88%E7%AB%99%E4%B8%8D%E4%BD%8F"><span class="nav-number">1.3.</span> <span class="nav-text">三、分层来看：“过时论”为什么站不住</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%B8%80%EF%BC%89%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B1%82%EF%BC%9A%E5%A4%A7%E6%95%B0%E6%8D%AE%E9%A6%96%E5%85%88%E6%98%AF%E5%B7%A5%E4%BD%9C%E5%9F%BA%E7%A1%80"><span class="nav-number">1.3.1.</span> <span class="nav-text">（一）数据要素层：大数据首先是工作基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%BA%8C%EF%BC%89%E8%AE%A1%E7%AE%97%E5%BB%BA%E6%A8%A1%E5%B1%82%EF%BC%9A%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E6%98%AF%E6%89%A9%E5%B1%95%EF%BC%8C%E4%B8%8D%E6%98%AF%E6%9B%BF%E4%BB%A3"><span class="nav-number">1.3.2.</span> <span class="nav-text">（二）计算建模层：大语言模型是扩展，不是替代</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%B8%89%EF%BC%89%E8%A7%84%E5%88%99%E8%8E%B7%E5%8F%96%E6%96%B9%E5%BC%8F%EF%BC%9A%E5%A4%9A%E4%B8%80%E4%B8%AA%E7%BB%B4%E5%BA%A6%E7%9C%8B%E6%BC%94%E8%BF%9B"><span class="nav-number">1.3.3.</span> <span class="nav-text">（三）规则获取方式：多一个维度看演进</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9B%9B%E3%80%81%E4%B8%A4%E4%B8%AA%E5%B9%B3%E5%8F%B0%EF%BC%9A%E7%B3%BB%E7%BB%9F%E5%91%88%E7%8E%B0%E4%B8%8E%E5%B7%A5%E4%BD%9C%E6%8E%A8%E8%BF%9B"><span class="nav-number">1.4.</span> <span class="nav-text">四、两个平台：系统呈现与工作推进</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%B8%80%EF%BC%89%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%B3%95%E5%BE%8B%E7%9B%91%E7%9D%A3%E6%A8%A1%E5%9E%8B%E5%B9%B3%E5%8F%B0"><span class="nav-number">1.4.1.</span> <span class="nav-text">（一）大数据法律监督模型平台</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%BA%8C%EF%BC%89%E5%88%91%E4%BA%8B%E8%AF%89%E8%AE%BC%E7%9B%91%E7%9D%A3%E5%B9%B3%E5%8F%B0"><span class="nav-number">1.4.2.</span> <span class="nav-text">（二）刑事诉讼监督平台</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%EF%BC%88%E4%B8%89%EF%BC%89%E4%B8%A4%E4%B8%AA%E5%B9%B3%E5%8F%B0%E6%98%AF%E5%88%86%E5%B7%A5%EF%BC%8C%E4%B8%8D%E6%98%AF%E9%87%8D%E5%A4%8D"><span class="nav-number">1.4.3.</span> <span class="nav-text">（三）两个平台是分工，不是重复</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%94%E3%80%81%E7%BB%93%E8%AF%AD"><span class="nav-number">1.5.</span> <span class="nav-text">五、结语</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">Robin</p>
+  <div class="site-description" itemprop="description">法律,数字检察</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">37</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">4</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">标签</span>
+      </div>
+  </nav>
+</div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://blog.acsy.com/2026/big-data.html">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="Robin">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="法数纵横">
+      <meta itemprop="description" content="法律,数字检察">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="大数据法律监督不是“牛夫人” | 法数纵横">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          大数据法律监督不是“牛夫人”
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-12-13 00:00:00" itemprop="dateCreated datePublished" datetime="2026-12-13T00:00:00+08:00">2026-12-13</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-12-17 11:03:21" itemprop="dateModified" datetime="2026-12-17T11:03:21+08:00">2026-12-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/article/" itemprop="url" rel="index"><span itemprop="name">article</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><ul>
+<li>数字检察有广义、狭义两说。广义的数字检察是数字中国在检察机关的具体体现，涵盖法律监督、检察办案、检察管理、检察服务；狭义的数字检察，基本等价于大数据法律监督——梳理业务规则、建立监督模型、发现类案线索，进而推动个案纠正、类案治理和机制完善。</li>
+<li>“大数据法律监督过时了，将来是智能体法律监督”，这个说法的问题在于把数据要素层和计算建模层混为一谈。大数据法律监督的“大数据”，首先是法律监督的工作基础。</li>
+<li>“人工智能+大数据法律监督”的表述是准确的：不是人工智能取代大数据法律监督，而是人工智能赋能大数据法律监督。大数据是底座，智能是引擎。</li>
+<li>人工智能+大数据法律监督正当其时。过去受技术能力限制，平台处理不了非结构化数据，建模还得靠“拖拉拽”；AI补上了这两块短板——裁判文书可以理解了，规则可以用自然语言梳理了。</li>
+<li>不是替代，而是扩展。法律监督模型从关系代数式的精确查询，扩展为“关系代数算子+LLM语义算子”的混合建模：前者负责精确集合运算，后者处理模糊条件和非结构化字段。两者各有优势，也各有代价，需要约束。</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h1 id="大数据法律监督不是“牛夫人”"><a href="#大数据法律监督不是“牛夫人”" class="headerlink" title="大数据法律监督不是“牛夫人”"></a>大数据法律监督不是“牛夫人”</h1><p>最近，检察系统有两个热词：一个是“智能体”，一个是大数据法律监督。于是有一种说法流传开来——“大数据法律监督过时了，将来是智能体法律监督”。</p>
+<p>这话乍听像那么回事，细想却别扭。它把两个不同层面的东西摆在一张桌子上，比出了新旧，却比错了对象。《大话西游》里有句台词：“以前叫人家小甜甜，现在叫人家牛夫人。”技术一换代，就给原来的活儿贴上“过时”的标签，多少有点这个意思。</p>
+<p>可大数据法律监督，真不是“牛夫人”。</p>
+<p>趁着周末，把这件事捋一捋，也算给自己做一次思维体操。</p>
+<h2 id="一、先捋背景：数字中国、数字检察、大数据法律监督"><a href="#一、先捋背景：数字中国、数字检察、大数据法律监督" class="headerlink" title="一、先捋背景：数字中国、数字检察、大数据法律监督"></a>一、先捋背景：数字中国、数字检察、大数据法律监督</h2><h3 id="（一）数字检察"><a href="#（一）数字检察" class="headerlink" title="（一）数字检察"></a>（一）数字检察</h3><p>应勇检察长指出：</p>
+<blockquote>
+<p>数字检察是数字中国的重要组成部分，是数字中国在检察机关的具体体现，其根本是赋能法律监督，促进检察办案更加公正、检察管理更加科学、检察服务更加精准，推进检察工作现代化。</p>
+</blockquote>
+<p>这句话把数字检察的业务场景说得很清楚：法律监督、检察办案、检察管理、检察服务，四块都在里面。检察办案方面，张雪樵副检察长在<a href="https://blog.acsy.com/2026/ai-dp.html">《抢抓人工智能新机遇 绘就数字检察新篇章》</a>一文中，对这几年的检察实践作了全面总结和分析；法律监督方面，全国正在推进的“人工智能+大数据法律监督”实战练兵活动正当其时，这正是“推动数字检察深化升级”的具体举措。</p>
+<h3 id="（二）大数据法律监督"><a href="#（二）大数据法律监督" class="headerlink" title="（二）大数据法律监督"></a>（二）大数据法律监督</h3><p>数字检察取广义，内涵更加丰富，除监督外，还有办案、管理和服务；而狭义的数字检察，则基本等价于大数据法律监督：</p>
+<blockquote>
+<p>检察机关通过数字化、智能化技术，在履行司法办案职能过程中，通过对业务规则进行梳理分析，建立法律监督模型及配套系统，发现类案线索后移送相关部门对相关违法犯罪进行查处，对相关民事行政案件进行纠正，对侵犯公益行为进行监督，对社会治理机制进行系统性完善的法律监督新模式。</p>
+</blockquote>
+<p>这个定义来自<a href="https://blog.acsy.com/2023/dp-ten.html">《数字检察工作中的十个关系》</a>，有点长，但里面有三层意思值得留意：起点是业务规则，不是技术；中间是监督模型，把规则固化成可以反复运行的东西；落点是线索移送和机制完善，说明模型本身不是目的，办案和治理才是。</p>
+<h2 id="二、人工智能对大数据法律监督工作的助力"><a href="#二、人工智能对大数据法律监督工作的助力" class="headerlink" title="二、人工智能对大数据法律监督工作的助力"></a>二、人工智能对大数据法律监督工作的助力</h2><h3 id="（一）数据支持能力的扩展"><a href="#（一）数据支持能力的扩展" class="headerlink" title="（一）数据支持能力的扩展"></a>（一）数据支持能力的扩展</h3><p>前些年的大数据法律监督，受技术能力所限，大多只能处理结构化数据，文书这类非结构化数据进不了模型。凡是需要做要素提取、语义分析的监督，只能先在线下用别的工具预处理，再把结果导入平台。这一折腾，效率先打了折扣；更麻烦的是，不是每家检察院都有做数据预处理的能力。</p>
+<p>大语言模型的出现，补上了这块短板——机器开始学会“读卷宗”。检察文书、裁判文书、电子卷宗这些半结构化、非结构化数据，过去因为不好用而“沉睡”，如今能读进来、用起来，法律监督的覆盖面一下就宽了。</p>
+<p>注意：变的只是“能读什么数据”，不是“还要不要数据”。数据依然是前提，模型依然是工具。</p>
+<h3 id="（二）智能建模能力的支持"><a href="#（二）智能建模能力的支持" class="headerlink" title="（二）智能建模能力的支持"></a>（二）智能建模能力的支持</h3><p>最高检有关材料对监督模型有过这样的判断：</p>
+<blockquote>
+<p>监督模型大体可分为简单模型和复杂模型，其中90%的模型是单表、两表关联应用，主要涉及筛选、对比、碰撞等简单操作，通用建模平台一般能够承载。</p>
+</blockquote>
+<p>这说明，模型构建的门槛比很多同志想象的要低。但门槛低不等于没门槛。“拖拉拽”这类操作，对长期做业务、不写代码的检察官来说，仍然不够友好。智能建模要解决的，正是这“最后一公里”。</p>
+<p>检察官真正要做的，是把业务规则说清楚、把数据关系理清楚。剩下的事情可以交给机器：从电子卷宗里批量提取数据要素，自动梳理建模思路，生成思维导图初稿。过去折腾半个月的活，现在也许半天就能搭起来。</p>
+<p>再往前走一步，检察官把数据、法律法规监督依据交给智能体，智能体就能够以“黑盒”方式输出法律监督线索——当然，我们还要考虑效率和质量的问题，之后讨论。</p>
+<h3 id="（三）知识管理能力的支持"><a href="#（三）知识管理能力的支持" class="headerlink" title="（三）知识管理能力的支持"></a>（三）知识管理能力的支持</h3><p>这是最容易被忽视、却最有战略价值的一点。<br>当前最高检大数据法律监督平台已上架 800 多个模型，背后是海量的法律监督规则。这些规则散落在一个个模型里，亟需梳理总结、体系化：</p>
+<ul>
+<li>建立“业务—场景—监督点—监督事项”的体系架构，让每个模型都能在业务地图上找到自己的位置；</li>
+<li>建立“监督规则—法律依据”的映射关系，让每条规则都能够溯源。</li>
+</ul>
+<p>把这些以大数据为工作基础的规则整理出来，受益的不只是检察官。法律法规、指导案例、工作规范，连同检察官的办案逻辑和实务经验，都可以转化成机器可识别、可执行的规范——用业务规则把大模型的“幻觉”焊死：大语言模型能自由发挥的空间越小，监督线索就越可靠。</p>
+<h2 id="三、分层来看：“过时论”为什么站不住"><a href="#三、分层来看：“过时论”为什么站不住" class="headerlink" title="三、分层来看：“过时论”为什么站不住"></a>三、分层来看：“过时论”为什么站不住</h2><p>大数据法律监督说到底就三步：数据资源—分析过程—线索输出。换成IT的说法，就是数据输入—数据运算—数据输出。</p>
+<h3 id="（一）数据要素层：大数据首先是工作基础"><a href="#（一）数据要素层：大数据首先是工作基础" class="headerlink" title="（一）数据要素层：大数据首先是工作基础"></a>（一）数据要素层：大数据首先是工作基础</h3><p>回到开头那个说法。“大数据法律监督过时了，将来是智能体法律监督”，这种说法没有真正理解“大数据法律监督”的内涵。它的思路，和把“数字检察”改叫“数智检察”如出一辙：拿技术演进的阶段，去定义战略的阶段。问题就出在，把数据要素层和计算建模层混为一谈。</p>
+<p>从数据要素层看，“大数据”首先是法律监督的工作基础。它监督的对象，是已经数字化的物理世界；它做的事，是在掌握的数据里发现监督线索。这个大数据，既包括结构化数据，也包括半结构化和非结构化数据。</p>
+<p>所以说，“人工智能+大数据法律监督”这个表述是准确的：不是人工智能取代大数据法律监督，而是人工智能赋能大数据法律监督。大数据是底座，智能是引擎。数据再好，没有引擎，线索跑不出来；底座不牢，引擎再强，也是空转。</p>
+<h3 id="（二）计算建模层：大语言模型是扩展，不是替代"><a href="#（二）计算建模层：大语言模型是扩展，不是替代" class="headerlink" title="（二）计算建模层：大语言模型是扩展，不是替代"></a>（二）计算建模层：大语言模型是扩展，不是替代</h3><p>从计算建模层看，法律监督模型长期以关系代数式的精确查询和规则运算为骨架。这个选择有它的道理：查询语义可以精确定义，可以做等价变换和优化，结果也能证明对错。如今，这套骨架可以扩展为关系代数算子与LLM语义算子的组合建模——LLM作为语义节点，处理模糊条件和非结构化字段；关系代数负责精确的集合运算。</p>
+<p>两者各有所长。SQL这类基于关系代数的语言，在精确的结构化查询上高效、可靠；LLM的长处是语义理解，自然语言接口、模糊匹配、非结构化字段处理，都是它的强项。过去的模型处理不了文书里的模糊表述，嵌入LLM语义算子之后，这类查询的覆盖率和匹配准确率都有提升。</p>
+<p>但代价要看清：LLM调用有成本，结果的可解释性也弱一些。所以必须加以约束，不能把“看起来对”当成“确实对”。在法律监督这个场景里，一条线索错了，后面可能就是一次错误的监督。</p>
+<p>智能体则是在这种组合建模之上，再加一层规划、工具调用和多步执行的能力。它跑得再远，也要落在大数据这个基础之上。所以不是“大数据过时了”，而是数据基础之上，叠加了更复杂的计算和执行形态。</p>
+<h3 id="（三）规则获取方式：多一个维度看演进"><a href="#（三）规则获取方式：多一个维度看演进" class="headerlink" title="（三）规则获取方式：多一个维度看演进"></a>（三）规则获取方式：多一个维度看演进</h3><p>过去我们习惯用“信息化—数字化—智能化”的线性叙事，一个阶段接着一个阶段，好像后一个总要把前一个替掉。但分析复杂的业务领域，只有一个时间轴不够，至少还要加两个维度：一个是数字化覆盖度，也就是物理世界被纳入数字系统的程度；一个是规则获取方式，也就是规则靠人工抽象、人机协同，还是智能萃取。</p>
+<p>受技术能力限制，当前全国应用的大数据法律监督平台，大体还处在“低数字化覆盖+人工规则”的阶段。正在开展的“人工智能+大数据法律监督”实战练兵，展示的是另一种可能：平台应当也必将走向“高数字化覆盖+智能萃取规则”。</p>
+<h2 id="四、两个平台：系统呈现与工作推进"><a href="#四、两个平台：系统呈现与工作推进" class="headerlink" title="四、两个平台：系统呈现与工作推进"></a>四、两个平台：系统呈现与工作推进</h2><p>要理解大数据法律监督工作，有两个平台绕不开。</p>
+<h3 id="（一）大数据法律监督模型平台"><a href="#（一）大数据法律监督模型平台" class="headerlink" title="（一）大数据法律监督模型平台"></a>（一）大数据法律监督模型平台</h3><p>它是基于大数据开展某一方向的法律监督，注重规律性：从海量数据中发现某个领域的共性违法问题，推出批量监督线索，侧重类案监督和系统治理。某种意义上，这个平台更接近“符号主义”——倚重专家系统和关系代数运算，LLM节点作为补充。</p>
+<p>今年开展的“人工智能+大数据法律监督”实战练兵，验证了一种工作模式：数字检察办案团队，业务加技术。最高检、省级院和有条件的市级院设有数字检察指挥中心，常态化组建、练兵办案团队，把“统一调集数据、统一建用模型、统一分流线索、监督成案反馈”的闭环做实。数据可以由最高检、省级院调集，也可以从基层院“众筹”。具体做法是不囿于现有模型，根据业务需求和数据基础现场“拆题”，确定数据需求和业务规则，依托工具和平台开展数据治理、模型构建、线索筛查。无招胜有招，灵活、高效，不搞大而全。</p>
+<h3 id="（二）刑事诉讼监督平台"><a href="#（二）刑事诉讼监督平台" class="headerlink" title="（二）刑事诉讼监督平台"></a>（二）刑事诉讼监督平台</h3><p>包括侦查活动监督平台、审判监督平台等，是基于本案数据开展全案监督，注重实时性。它嵌入检察业务应用系统，从个案中实时推出监督线索，侧重个案实体监督。从长远看，还应当支持跨案推出监督线索。某种意义上，这个平台更接近“连接主义”——从电子卷宗、文书卷宗等半结构化、非结构化数据中做要素提取和语义分析。</p>
+<h3 id="（三）两个平台是分工，不是重复"><a href="#（三）两个平台是分工，不是重复" class="headerlink" title="（三）两个平台是分工，不是重复"></a>（三）两个平台是分工，不是重复</h3><p>前者以数据为中心，后者以案件为中心。不是重复建设，而是分工协作。这其实也是“在办案中监督、在监督中办案”的系统化表达：法律监督是办案的目的、价值和意义所在；办案也不是简单的、孤立的诉讼活动，而是通过诉讼活动保障法律统一正确实施。</p>
+<h2 id="五、结语"><a href="#五、结语" class="headerlink" title="五、结语"></a>五、结语</h2><p>“牛夫人”这个梗之所以流行，是因为它戳中了一种常见心理：新的来了，旧的就该退场。技术演进确实快，智能体也确实代表方向。但技术换掉的是工具，不是地基。大数据法律监督的“大数据”，是法律监督的地基；智能体再聪明，也要站在这块地基上干活。</p>
+<p>如果要用一句话概括，可以分三层：</p>
+<ul>
+<li>底座没有变。数据仍是监督的起点。结构化数据要用，半结构化、非结构化数据也要用；先有数据，才谈得上监督。</li>
+<li>引擎在升级。从人工梳理规则，到“拖拉拽”建模，再到自然语言建模、智能体执行，动力一代比一代强。</li>
+<li>目的始终没变。发现线索、纠正违法、促进治理，把法律监督做实。这是评价技术好坏的标准，而不是反过来，让技术来定义监督。</li>
+</ul>
+<p>问题来了：</p>
+<p>实务中，检察官希望怎样开展大数据法律监督工作？</p>
+<hr>
+<blockquote>
+<p>博文作者： Robin<br>博客地址： <a href="https://blog.acsy.com/">法数纵横</a>-<a href="https://blog.acsy.com/">https://blog.acsy.com/</a><br>微信公号：<a target="_blank" rel="noopener" href="https://mp.weixin.qq.com/s/c18Mf5Oj0ndQfM5GwfRc6g">https://mp.weixin.qq.com/s/c18Mf5Oj0ndQfM5GwfRc6g</a><br>版权声明： 所有文章除特别声明外，均采用 CC BY-NC-SA 4.0 许可协议。转载请注明出处！</p>
+</blockquote>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/chengdu-ai.html" rel="prev" title="为“人的全面发展”插上数智之翼">
+                  <i class="fa fa-angle-left"></i> 为“人的全面发展”插上数智之翼
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/2026/xun-hui.html" rel="next" title="四川成都：新系统助力监狱巡回检察提质增效">
+                  四川成都：新系统助力监狱巡回检察提质增效 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Robin</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
